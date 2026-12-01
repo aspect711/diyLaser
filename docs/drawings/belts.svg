@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="192" viewBox="0 0 736 192" role="img" aria-labelledby="title">
+  <title id="title">Маршруты ремней CoreXY</title>
+  <style>
+    text { font: 14px system-ui, sans-serif; fill: #20242c; dominant-baseline: middle; }
+    .sub { fill: #555e6b; }
+    .field-line { fill: none; stroke: #255894; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .label-underlay { paint-order: stroke; stroke: #ffffff; stroke-width: 5; stroke-linejoin: round; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g>
+  <rect x="20" y="28" width="320" height="126" rx="3" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="23" y="35" width="314" height="112" rx="2" fill="#ffffff" stroke="#94969a" stroke-width=".8"/>
+  <polyline points="36,91 324,91" fill="none" stroke="#b1b2b5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="160.8,91 58.4,91 58.4,136 317.6,136 317.6,48 317.27,45.52 316.31,43.2 314.79,41.21 312.8,39.69 310.48,38.73 308,38.4 305.52,38.73 303.2,39.69 301.21,41.21 299.69,43.2 298.73,45.52 298.4,48 298.4,91 199.2,91" fill="none" stroke="#265fa2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="58.4" cy="91" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="58.4" cy="91" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="298.4" cy="91" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="298.4" cy="91" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="58.4" cy="136" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="58.4" cy="136" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="317.6" cy="136" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="317.6" cy="136" r="1.35" fill="#94969a" stroke="none"/>
+  <rect x="301" y="40" width="14" height="14" rx="2" fill="#265fa2" stroke="#94969a" stroke-width=".8"/>
+  <text x="308" y="17" text-anchor="middle" class="" >A</text>
+  <rect x="51.4" y="40" width="14" height="14" rx="2" fill="#dbdcdd" stroke="#94969a" stroke-width=".8"/>
+  <text x="58.4" y="17" text-anchor="middle" class="sub" >B</text>
+  <rect x="160.8" y="80" width="38.4" height="22" rx="2" fill="#44474e" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="160.8" cy="91" r="2.8" fill="#265fa2" stroke="none"/>
+  <circle cx="199.2" cy="91" r="2.8" fill="#265fa2" stroke="none"/>
+  <text x="180" y="175" text-anchor="middle">Ремень A · правый двигатель</text>
+  </g>
+  <g transform="translate(376 0)">
+  <rect x="20" y="28" width="320" height="126" rx="3" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="23" y="35" width="314" height="112" rx="2" fill="#ffffff" stroke="#94969a" stroke-width=".8"/>
+  <polyline points="324,91 36,91" fill="none" stroke="#b1b2b5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="199.2,91 301.6,91 301.6,136 42.4,136 42.4,48 42.73,45.52 43.69,43.2 45.21,41.21 47.2,39.69 49.52,38.73 52,38.4 54.48,38.73 56.8,39.69 58.79,41.21 60.31,43.2 61.27,45.52 61.6,48 61.6,91 160.8,91" fill="none" stroke="#854a1c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="301.6" cy="91" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="301.6" cy="91" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="61.6" cy="91" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="61.6" cy="91" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="301.6" cy="136" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="301.6" cy="136" r="1.35" fill="#94969a" stroke="none"/>
+  <circle cx="42.4" cy="136" r="5.2" fill="#ededee" stroke="#94969a"/>
+  <circle cx="42.4" cy="136" r="1.35" fill="#94969a" stroke="none"/>
+  <rect x="45" y="40" width="14" height="14" rx="2" fill="#854a1c" stroke="#94969a" stroke-width=".8"/>
+  <text x="52" y="17" text-anchor="middle" class="" >B</text>
+  <rect x="294.6" y="40" width="14" height="14" rx="2" fill="#dbdcdd" stroke="#94969a" stroke-width=".8"/>
+  <text x="301.6" y="17" text-anchor="middle" class="sub" >A</text>
+  <rect x="160.8" y="80" width="38.4" height="22" rx="2" fill="#44474e" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="199.2" cy="91" r="2.8" fill="#854a1c" stroke="none"/>
+  <circle cx="160.8" cy="91" r="2.8" fill="#854a1c" stroke="none"/>
+  <text x="180" y="175" text-anchor="middle">Ремень B · левый двигатель</text>
+  </g>
+</svg>

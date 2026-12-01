@@ -1,0 +1,300 @@
+<div id="corexy-a4-layout">
+  <section aria-labelledby="corexy-plan-title">
+    <h3 id="corexy-plan-title">Вид сверху</h3>
+    <svg data-view="plan" role="img" aria-label="Рама 600 на 540 миллиметров, рельсы X и Y и два листа A4 в рабочем поле 450 на 320 миллиметров"></svg>
+    <div class="corexy-legend">
+      <span><i class="rail-key"></i>Рельсы MGN12</span>
+      <span><i class="field-key"></i>Рабочее поле</span>
+      <span><i class="sheet-key"></i>Фанера A4</span>
+    </div>
+    <p class="text-small corexy-compact-labels">Балка X 600 мм · рельс X 550 мм · два рельса Y по 450 мм</p>
+  </section>
+
+  <section aria-labelledby="corexy-assembly-title">
+    <h3 id="corexy-assembly-title">Объёмный вид</h3>
+    <svg data-view="assembly" role="img" aria-label="Алюминиевая рама в аксонометрии. Два двигателя закреплены сзади, подвижная балка лежит на двух рельсах, лазерная головка LaserTree LT-K40 крепится спереди балки над листами фанеры"></svg>
+  </section>
+
+  <section aria-labelledby="corexy-belts-title">
+    <h3 id="corexy-belts-title">Принцип укладки ремней</h3>
+    <div class="corexy-belts">
+      <figure><svg data-view="belt-a" role="img" aria-label="Ремень A проходит от каретки через левый ролик балки, передние ролики, правый двигатель и правый ролик балки обратно к каретке"></svg><figcaption>Ремень A · правый двигатель</figcaption></figure>
+      <figure><svg data-view="belt-b" role="img" aria-label="Ремень B проходит от каретки через правый ролик балки, передние ролики, левый двигатель и левый ролик балки обратно к каретке"></svg><figcaption>Ремень B · левый двигатель</figcaption></figure>
+    </div>
+    <p class="text-small">Ремни идут в двух плоскостях по высоте. Передние ролики закреплены на раме, боковые ролики на концах подвижной балки.</p>
+  </section>
+</div>
+
+<style>
+  #corexy-a4-layout {
+    --outline: color-mix(in srgb, var(--foreground) 48%, var(--background));
+    --groove: color-mix(in srgb, var(--foreground) 35%, var(--background));
+    --al-top: color-mix(in srgb, var(--foreground) 8%, var(--background));
+    --al-front: color-mix(in srgb, var(--foreground) 16%, var(--background));
+    --al-side: color-mix(in srgb, var(--foreground) 24%, var(--background));
+    --rail-top: color-mix(in srgb, var(--blue) 31%, var(--al-front));
+    --rail-side: color-mix(in srgb, var(--blue) 47%, var(--al-side));
+    --head-top: color-mix(in srgb, var(--foreground) 70%, var(--background));
+    --head-front: color-mix(in srgb, var(--foreground) 84%, var(--background));
+    --head-side: color-mix(in srgb, var(--foreground) 78%, var(--background));
+    --wood-top: color-mix(in srgb, var(--orange) 22%, var(--background));
+    --wood-side: color-mix(in srgb, var(--orange) 38%, var(--al-front));
+    --wood-edge: color-mix(in srgb, var(--orange) 48%, var(--outline));
+    --field: color-mix(in srgb, var(--blue) 62%, var(--foreground));
+    --field-fill: color-mix(in srgb, var(--blue) 6%, var(--background));
+    --belt-a: color-mix(in srgb, var(--blue) 70%, var(--foreground));
+    --belt-b: color-mix(in srgb, var(--orange) 65%, var(--foreground));
+    color: var(--foreground);
+    display: grid;
+    gap: calc(var(--font-size-base) * 1.6);
+  }
+  #corexy-a4-layout section { min-width: 0; }
+  #corexy-a4-layout svg { display: block; width: 100%; }
+  #corexy-a4-layout svg text { fill: var(--foreground); dominant-baseline: middle; }
+  #corexy-a4-layout svg .sub { fill: var(--muted-foreground); }
+  #corexy-a4-layout svg .dim { fill: none; stroke: var(--outline); stroke-width: 1; }
+  #corexy-a4-layout svg .field-line { fill: none; stroke: var(--field); stroke-width: 1.2; stroke-dasharray: 5 4; }
+  #corexy-a4-layout svg .label-underlay { paint-order: stroke; stroke: var(--background); stroke-width: 5; stroke-linejoin: round; }
+  #corexy-a4-layout .corexy-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; justify-content: center; color: var(--muted-foreground); }
+  #corexy-a4-layout .corexy-legend span { display: inline-flex; gap: .45rem; align-items: center; }
+  #corexy-a4-layout .corexy-legend i { width: 15px; height: 8px; box-sizing: border-box; }
+  #corexy-a4-layout .rail-key { background: var(--rail-side); }
+  #corexy-a4-layout .field-key { border: 1px dashed var(--field); }
+  #corexy-a4-layout .sheet-key { background: var(--wood-top); border: 1px solid var(--wood-edge); }
+  #corexy-a4-layout .corexy-belts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  #corexy-a4-layout figure { margin: 0; }
+  #corexy-a4-layout figcaption { text-align: center; }
+  #corexy-a4-layout p { margin-top: .7rem; color: var(--muted-foreground); }
+  #corexy-a4-layout .corexy-compact-labels { display: none; text-align: center; }
+  @media (max-width: 599px) {
+    #corexy-a4-layout .corexy-compact-labels { display: block; }
+  }
+  @media (max-width: 540px) {
+    #corexy-a4-layout .corexy-belts { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById('corexy-a4-layout');
+  const frame = { width: 600, depth: 540 };
+  const beamY = 270;
+  const laser = { x: 300, y: beamY - 59, width: 66, depth: 66, height: 134, bottom: 30 };
+  const field = { x: 75, y: laser.y - 160, w: 450, d: 320 };
+  const sheets = [field.x + 10, field.x + 230].map(x => ({ x, y: field.y + 11.5, w: 210, d: 297 }));
+  const yRailX = [10, frame.width - 10];
+  const v = name => `var(--${name})`;
+  const round = value => +value.toFixed(2);
+  const point = ([x, y]) => `${round(x)},${round(y)}`;
+  const poly = (points, fill, stroke = v('outline'), lineWidth = .8) => `<polygon points="${points.map(point).join(' ')}" fill="${fill}" stroke="${stroke}" stroke-width="${lineWidth}" stroke-linejoin="round"/>`;
+  const path = (points, stroke, lineWidth = 1, attributes = '') => `<polyline points="${points.map(point).join(' ')}" fill="none" stroke="${stroke}" stroke-width="${lineWidth}" stroke-linejoin="round" stroke-linecap="round" ${attributes}/>`;
+  const text = (x, y, value, cls = '', anchor = 'middle', attributes = '') => `<text x="${round(x)}" y="${round(y)}" text-anchor="${anchor}" class="${cls}" ${attributes}>${value}</text>`;
+  const dot = ([x,y], r, fill, stroke = 'none') => `<circle cx="${round(x)}" cy="${round(y)}" r="${round(r)}" fill="${fill}" stroke="${stroke}"/>`;
+  const rect = (x, y, w, h, fill, stroke = 'none', r = 0) => `<rect x="${round(x)}" y="${round(y)}" width="${round(w)}" height="${round(h)}" rx="${r}" fill="${fill}" stroke="${stroke}" stroke-width=".8"/>`;
+
+  function plan(width) {
+    const narrow = width < 600;
+    const scale = Math.min((width - (narrow ? 64 : 120)) / 600, .84);
+    const x0 = (width - 600 * scale) / 2;
+    const y0 = 64;
+    const p = (x,y) => [x0 + scale * x, y0 + scale * (frame.depth - y)];
+    const block = (x,y,w,d,fill,stroke) => rect(...p(x,y+d),w*scale,d*scale,fill,stroke);
+    const rule = (a,b,color,lineWidth) => path([p(...a),p(...b)],color,lineWidth);
+    const line = (...points) => path(points,v('outline'));
+    const dims = (a,b,offset,label) => {
+      const along = a[1] === b[1];
+      const shift = ([x,y],distance) => along ? [x,y+distance] : [x+distance,y];
+      const pa = shift(a,offset), pb = shift(b,offset);
+      const mid = [(pa[0]+pb[0])/2,(pa[1]+pb[1])/2];
+      const tick = ([x,y]) => line([x-3,y+3],[x+3,y-3]);
+      return line(a,shift(a,offset + Math.sign(offset)*5)) + line(b,shift(b,offset + Math.sign(offset)*5)) + line(pa,pb) + tick(pa) + tick(pb) + text(...shift(mid,-6),label,'label-underlay','middle',along ? '' : `transform="rotate(-90 ${mid[0]-6} ${mid[1]})"`);
+    };
+    const base = [];
+    base.push(block(0,0,600,20,v('al-top'),v('outline')),block(0,520,600,20,v('al-top'),v('outline')));
+    for (const x of yRailX) {
+      base.push(block(x-10,20,20,500,v('al-top'),v('outline')));
+      base.push(block(x-6,45,12,450,v('rail-top'),v('rail-side')));
+      for (let millimetres = 57.5; millimetres < 495; millimetres += 25) base.push(dot(p(x,millimetres),.85,v('outline')));
+      base.push(block(x-13.5,beamY-22.9,27,45.8,v('rail-side'),v('outline')));
+    }
+    base.push(block(field.x,field.y,field.w,field.d,v('field-fill')));
+    for (const sheet of sheets) {
+      base.push(block(sheet.x,sheet.y,sheet.w,sheet.d,v('wood-top'),v('wood-edge')));
+      base.push(text(...p(sheet.x+sheet.w/2,151),'A4'));
+      if (!narrow) base.push(text(...p(sheet.x+sheet.w/2,126),'210 × 297','sub'));
+    }
+    const [fx,fy] = p(field.x,field.y+field.d);
+    base.push(`<rect class="field-line" x="${fx}" y="${fy}" width="${field.w*scale}" height="${field.d*scale}"/>`);
+    base.push(block(0,beamY-10,600,20,v('al-front'),v('outline')));
+    base.push(block(25,beamY-18,550,8,v('rail-top'),v('rail-side')));
+    for (let x=37.5; x<575; x+=25) base.push(dot(p(x,beamY-14),.8,v('outline')));
+    base.push(block(laser.x-22.9,beamY-23,45.8,13,v('rail-side'),v('outline')));
+    base.push(block(laser.x-laser.width/2,laser.y-laser.depth/2,laser.width,laser.depth,v('head-front'),v('outline')));
+    base.push(dot(p(laser.x,laser.y),5*scale,v('al-top'),v('outline')));
+    [38,562].forEach((x, i) => {
+      base.push(block(x-21,497,42,42,v('al-side'),v('outline')));
+      base.push(dot(p(x,519),8*scale,v('head-top')),dot(p(x,519),2*scale,v('al-top')));
+      base.push(text(...p(x,560),i === 0 ? 'B' : 'A'));
+    });
+    for (const x of [26,574]) {
+      base.push(block(x-16,15,32,32,v('al-side'),v('outline')));
+      base.push(dot(p(x,32),8*scale,v('al-top'),v('outline')),dot(p(x,32),2*scale,v('outline')));
+    }
+    const yBottom = p(0,0)[1];
+    base.push(dims(p(0,0),p(600,0),25,'600 мм'));
+    base.push(dims(p(0,0),p(0,540),-14,'540 мм'));
+    base.push(dims(p(field.x,field.y),p(field.x+field.w,field.y),15,'450 мм'));
+    base.push(dims(p(field.x+field.w,field.y),p(field.x+field.w,field.y+field.d),narrow ? 15 : 21,'320 мм'));
+    base.push(text(width/2,28,'Задняя сторона · два двигателя','sub'));
+    base.push(text(width/2,yBottom+52,'Передняя сторона','sub'));
+    if (!narrow) {
+      base.push(text(...p(195,325),'Балка X · 600 мм'));
+      base.push(rule([195,309],[195,286],v('outline')));
+      base.push(text(...p(415,215),'Лазер ~900 г'));
+      base.push(rule([361,215],[341,222],v('outline')));
+      base.push(text(...p(292,452),'Рельс X 550 мм · 2 рельса Y по 450 мм','sub'));
+    }
+    return { height: Math.ceil(yBottom+65), content: base.join('') };
+  }
+
+  function assembly(width) {
+    const raw = (x,y,z) => [.93*x+.50*y,.28*x-.49*y-.92*z];
+    const corners = [0,frame.width].flatMap(x => [0,frame.depth].flatMap(y => [-16,0,laser.bottom+laser.height+3].map(z => raw(x,y,z))));
+    const minX = Math.min(...corners.map(p=>p[0]));
+    const maxX = Math.max(...corners.map(p=>p[0]));
+    const minY = Math.min(...corners.map(p=>p[1]));
+    const maxY = Math.max(...corners.map(p=>p[1]));
+    const scale = Math.min((width-22)/(maxX-minX),.84);
+    const offsetX = (width-(maxX-minX)*scale)/2;
+    const offsetY = width < 520 ? 7 : 10;
+    const p = (x,y,z) => { const [u,w]=raw(x,y,z); return [offsetX+(u-minX)*scale,offsetY+(w-minY)*scale]; };
+    const layer = [];
+    const metal = [v('al-top'),v('al-front'),v('al-side')];
+    const head = [v('head-top'),v('head-front'),v('head-side')];
+    const rail = [v('rail-top'),v('rail-side'),v('rail-side')];
+    const wood = [v('wood-top'),v('wood-side'),v('wood-side')];
+    const edges = (coordinates,color,thickness=.8) => layer.push(path(coordinates.map(v=>p(...v)),color,thickness));
+    const box = (x,y,z,w,d,h,faces=metal,stroke=v('outline')) => {
+      const a=p(x,y,z+h), b=p(x+w,y,z+h), c=p(x+w,y+d,z+h), e=p(x,y+d,z+h);
+      layer.push(poly([a,b,p(x+w,y,z),p(x,y,z)],faces[1],stroke),poly([b,c,p(x+w,y+d,z),p(x+w,y,z)],faces[2],stroke),poly([a,b,c,e],faces[0],stroke));
+    };
+    const profileX = (y,z,w,h) => {
+      box(0,y,z,w,20,h);
+      edges([[0,y+10,z+h],[w,y+10,z+h]],v('groove'),1.7);
+      for(let height=10;height<h;height+=20) edges([[0,y,z+height],[w,y,z+height]],v('groove'),1.5);
+    };
+    const profileY = x => {
+      box(x,20,0,20,500,40);
+      for(const z of [10,30]) edges([[x+20,20,z],[x+20,520,z]],v('groove'),1.2);
+      edges([[x+10,20,40],[x+10,520,40]],v('groove'),1.6);
+    };
+    const disc = (x,y,z,r,fill,side,height) => {
+      const ring = (level,angle) => p(x+r*Math.cos(angle),y+r*Math.sin(angle),level);
+      const steps = Array.from({length:24},(_,i)=>i*Math.PI/12);
+      const rim = steps.map(angle=>ring(z+height,angle));
+      const exposed = steps.slice(12,24).concat([2*Math.PI]);
+      layer.push(poly(exposed.map(angle=>ring(z+height,angle)).concat(exposed.toReversed().map(angle=>ring(z,angle))),side));
+      layer.push(poly(rim,fill),dot(p(x,y,z+height),Math.max(1,2.4*scale),v('outline')));
+    };
+    const motor = x => {
+      box(x-25,491,19,50,42,6);
+      box(x-15,510,25,30,22,34);
+      box(x-21,498,59,42,42,39,head);
+      box(x-21,498,98,42,42,5);
+      disc(x,519,103,8,v('al-top'),v('al-side'),12);
+      for(const u of [x-16,x+16]) for(const y of [503,535]) layer.push(dot(p(u,y,103),.95,v('outline')));
+    };
+    const yRail = x => {
+      box(x-6,45,40,12,450,8,rail);
+      for(let y=57.5;y<495;y+=25) layer.push(dot(p(x,y,48),1.1,v('outline')));
+    };
+    for(const x of [4,568]) for(const y of [4,508]) box(x,y,-16,28,28,16,head);
+    profileX(520,0,600,20);
+    profileY(0);
+    yRail(10);
+    const bedFront = field.y - 20;
+    box(55,bedFront,6,490,360,12,head);
+    for (let x=62; x<545; x+=9) edges([[x,bedFront+1,18],[x,bedFront+359,18]],v('al-side'),.45);
+    for (let y=bedFront+8; y<bedFront+360; y+=9) edges([[56,y,18],[543,y,18]],v('al-side'),.45);
+    for(const sheet of sheets) box(sheet.x,sheet.y,18,sheet.w,sheet.d,4,wood,v('wood-edge'));
+    profileY(580);
+    yRail(590);
+    motor(38); motor(562);
+    profileX(0,0,600,20);
+    for(const x of yRailX) {
+      box(x-13.5,beamY-22.9,48,27,45.8,5,rail);
+      box(Math.max(0,x-11),beamY-22,53,21,44,4);
+    }
+    profileX(beamY-10,57,600,40);
+    box(25,beamY-18,81,550,8,12,rail);
+    for(let x=37.5;x<575;x+=25) layer.push(dot(p(x,beamY-18,87),1,v('outline')));
+    for(const x of [26,574]) {
+      box(x-16,beamY-12,97,32,25,6);
+      disc(x,beamY,103,8,v('al-top'),v('al-side'),12);
+      box(x-16,15,20,32,32,83);
+      disc(x,32,103,8,v('al-top'),v('al-side'),12);
+    }
+    box(laser.x-22.9,beamY-23,73.5,45.8,5,27,rail);
+    const laserBack = laser.y + laser.depth/2;
+    box(laser.x-23,laserBack,54,46,beamY-14-laserBack,45);
+    const lx=laser.x-laser.width/2, ly=laser.y-laser.depth/2;
+    const laserTop=laser.bottom+laser.height;
+    box(lx,ly,laser.bottom,laser.width,laser.depth,laser.height,head);
+    for(let z=laser.bottom+12;z<laserTop-3;z+=6) edges([[lx+2,ly,z],[lx+laser.width,ly,z],[lx+laser.width,ly+laser.depth-2,z]],v('al-side'),.64);
+    for(const r of [20,15,8]) {
+      const points = Array.from({length:25},(_,i) => {
+        const a=i*Math.PI/12;
+        return [laser.x+r*Math.cos(a),laser.y+r*Math.sin(a),laserTop+.5];
+      });
+      edges(points,v('al-front'),.85);
+    }
+    for (const x of [lx+9,lx+laser.width-9]) for (const y of [ly+7,ly+laser.depth-7]) layer.push(dot(p(x,y,laserTop),1,v('al-front')));
+    if (width >= 620) {
+      const callout = (a, end, label, anchor) => {
+        layer.push(path([p(...a),[end[0]+(anchor==='end'?12:-12),end[1]],end],v('outline')));
+        layer.push(dot(p(...a),2,v('outline')));
+        layer.push(text(end[0]+(anchor==='end'?-4:4),end[1],label,'label-underlay',anchor));
+      };
+      callout([415,270,97],[width-16,offsetY+32],'Балка 20 × 40','end');
+      callout([lx,ly+10,100],[24,offsetY+69],'LT-K40 · 900 г','start');
+    }
+    return { height: Math.ceil(offsetY+(maxY-minY)*scale+6), content: layer.join('') };
+  }
+
+  function belt(width, side) {
+    const w=Math.min(width-32,320), x0=(width-w)/2;
+    const mirror = x => side==='a' ? x : 1-x;
+    const q = (x,y) => [x0+w*mirror(x),y];
+    const line = (points, color, thick=1) => path(points.map(p=>q(...p)),color,thick);
+    const activeColor=v(`belt-${side}`);
+    const roller = (x,y) => dot(q(x,y),5.2,v('al-top'),v('outline')) + dot(q(x,y),1.35,v('outline'));
+    const data = [rect(x0,28,w,126,v('al-top'),v('outline'),3),rect(x0+3,35,w-6,112,v('background'),v('outline'),2)];
+    data.push(line([[.05,91],[.95,91]],v('groove'),7));
+    const bend=Array.from({length:13},(_,i)=>[.90+.03*Math.cos(i*Math.PI/12),48-.03*w*Math.sin(i*Math.PI/12)]);
+    data.push(line([[.44,91],[.12,91],[.12,136],[.93,136],...bend,[.87,91],[.56,91]],activeColor,2.2));
+    data.push(roller(.12,91),roller(.87,91),roller(.12,136),roller(.93,136));
+    for (const [x,label,active] of [[.90,side==='a'?'A':'B',true],[.12,side==='a'?'B':'A',false]]) {
+      const [cx,cy]=q(x,47);
+      data.push(rect(cx-7,cy-7,14,14,active?activeColor:v('al-front'),v('outline'),2));
+      data.push(text(cx,17,label,active?'':'sub'));
+    }
+    const [cx]=q(.5,91);
+    data.push(rect(cx-.06*w,80,.12*w,22,v('head-front'),v('outline'),2));
+    data.push(dot(q(.44,91),2.8,activeColor),dot(q(.56,91),2.8,activeColor));
+    return { height: 163, content: data.join('') };
+  }
+
+  function redraw(svg) {
+    const width = Math.floor(svg.getBoundingClientRect().width);
+    if (!width || svg.dataset.width===String(width)) return;
+    const view=svg.dataset.view;
+    const { height,content } = view==='plan' ? plan(width) : view==='assembly' ? assembly(width) : belt(width,view.at(-1));
+    svg.dataset.width=width;
+    svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+    svg.style.height=`${height}px`;
+    svg.innerHTML=content;
+  }
+  const observer=new ResizeObserver(entries=>entries.forEach(({ target })=>redraw(target)));
+  root.querySelectorAll('svg[data-view]').forEach(svg=>{ redraw(svg); observer.observe(svg); });
+})();
+</script>

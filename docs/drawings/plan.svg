@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="615" viewBox="0 0 736 615" role="img" aria-labelledby="title">
+  <title id="title">Рама CoreXY A4. Вид сверху</title>
+  <style>
+    text { font: 14px system-ui, sans-serif; fill: #20242c; dominant-baseline: middle; }
+    .sub { fill: #555e6b; }
+    .field-line { fill: none; stroke: #255894; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .label-underlay { paint-order: stroke; stroke: #ffffff; stroke-width: 5; stroke-linejoin: round; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="116" y="500.8" width="504" height="16.8" rx="0" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="116" y="64" width="504" height="16.8" rx="0" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="116" y="80.8" width="16.8" height="420" rx="0" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="119.36" y="101.8" width="10.08" height="378" rx="0" fill="#a4bdda" stroke="#7da3d0" stroke-width=".8"/>
+  <circle cx="124.4" cy="469.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="448.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="427.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="406.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="385.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="364.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="343.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="322.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="301.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="280.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="259.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="238.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="217.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="196.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="175.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="154.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="133.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="124.4" cy="112.3" r="0.85" fill="#94969a" stroke="none"/>
+  <rect x="113.06" y="271.56" width="22.68" height="38.47" rx="0" fill="#7da3d0" stroke="#94969a" stroke-width=".8"/>
+  <rect x="603.2" y="80.8" width="16.8" height="420" rx="0" fill="#ededee" stroke="#94969a" stroke-width=".8"/>
+  <rect x="606.56" y="101.8" width="10.08" height="378" rx="0" fill="#a4bdda" stroke="#7da3d0" stroke-width=".8"/>
+  <circle cx="611.6" cy="469.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="448.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="427.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="406.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="385.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="364.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="343.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="322.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="301.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="280.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="259.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="238.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="217.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="196.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="175.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="154.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="133.3" r="0.85" fill="#94969a" stroke="none"/>
+  <circle cx="611.6" cy="112.3" r="0.85" fill="#94969a" stroke="none"/>
+  <rect x="600.26" y="271.56" width="22.68" height="38.47" rx="0" fill="#7da3d0" stroke="#94969a" stroke-width=".8"/>
+  <rect x="179" y="205.96" width="378" height="268.8" rx="0" fill="#f2f7fc" stroke="none" stroke-width=".8"/>
+  <rect x="187.4" y="215.62" width="176.4" height="249.48" rx="0" fill="#f0dccb" stroke="#a77c5a" stroke-width=".8"/>
+  <text x="275.6" y="390.76" text-anchor="middle" class="" >A4</text>
+  <text x="275.6" y="411.76" text-anchor="middle" class="sub" >210 × 297</text>
+  <rect x="372.2" y="215.62" width="176.4" height="249.48" rx="0" fill="#f0dccb" stroke="#a77c5a" stroke-width=".8"/>
+  <text x="460.4" y="390.76" text-anchor="middle" class="" >A4</text>
+  <text x="460.4" y="411.76" text-anchor="middle" class="sub" >210 × 297</text>
+  <rect class="field-line" x="179" y="205.96" width="378" height="268.8"/>
+  <rect x="116" y="282.4" width="504" height="16.8" rx="0" fill="#dbdcdd" stroke="#94969a" stroke-width=".8"/>
+  <rect x="137" y="299.2" width="462" height="6.72" rx="0" fill="#a4bdda" stroke="#7da3d0" stroke-width=".8"/>
+  <circle cx="147.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="168.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="189.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="210.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="231.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="252.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="273.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="294.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="315.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="336.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="357.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="378.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="399.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="420.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="441.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="462.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="483.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="504.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="525.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="546.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="567.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <circle cx="588.5" cy="302.56" r="0.8" fill="#94969a" stroke="none"/>
+  <rect x="348.76" y="299.2" width="38.47" height="10.92" rx="0" fill="#7da3d0" stroke="#94969a" stroke-width=".8"/>
+  <rect x="340.28" y="312.64" width="55.44" height="55.44" rx="0" fill="#44474e" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="368" cy="340.36" r="4.2" fill="#ededee" stroke="#94969a"/>
+  <rect x="130.28" y="64.84" width="35.28" height="35.28" rx="0" fill="#c9cacc" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="147.92" cy="81.64" r="6.72" fill="#63666b" stroke="none"/>
+  <circle cx="147.92" cy="81.64" r="1.68" fill="#ededee" stroke="none"/>
+  <text x="147.92" y="47.2" text-anchor="middle" class="" >B</text>
+  <rect x="570.44" y="64.84" width="35.28" height="35.28" rx="0" fill="#c9cacc" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="588.08" cy="81.64" r="6.72" fill="#63666b" stroke="none"/>
+  <circle cx="588.08" cy="81.64" r="1.68" fill="#ededee" stroke="none"/>
+  <text x="588.08" y="47.2" text-anchor="middle" class="" >A</text>
+  <rect x="124.4" y="478.12" width="26.88" height="26.88" rx="0" fill="#c9cacc" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="137.84" cy="490.72" r="6.72" fill="#ededee" stroke="#94969a"/>
+  <circle cx="137.84" cy="490.72" r="1.68" fill="#94969a" stroke="none"/>
+  <rect x="584.72" y="478.12" width="26.88" height="26.88" rx="0" fill="#c9cacc" stroke="#94969a" stroke-width=".8"/>
+  <circle cx="598.16" cy="490.72" r="6.72" fill="#ededee" stroke="#94969a"/>
+  <circle cx="598.16" cy="490.72" r="1.68" fill="#94969a" stroke="none"/>
+  <polyline points="116,517.6 116,547.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="620,517.6 620,547.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="116,542.6 620,542.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="113,545.6 119,539.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="617,545.6 623,539.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="368" y="536.6" text-anchor="middle" class="label-underlay" >600 мм</text>
+  <polyline points="116,517.6 97,517.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="116,64 97,64" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="102,517.6 102,64" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="99,520.6 105,514.6" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="99,67 105,61" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="96" y="290.8" text-anchor="middle" class="label-underlay" transform="rotate(-90 96 290.79999999999995)">540 мм</text>
+  <polyline points="179,474.76 179,494.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="557,474.76 557,494.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="179,489.76 557,489.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="176,492.76 182,486.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="554,492.76 560,486.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="368" y="483.76" text-anchor="middle" class="label-underlay" >450 мм</text>
+  <polyline points="557,474.76 583,474.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="557,205.96 583,205.96" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="578,474.76 578,205.96" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="575,477.76 581,471.76" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="575,208.96 581,202.96" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="572" y="340.36" text-anchor="middle" class="label-underlay" transform="rotate(-90 572 340.36)">320 мм</text>
+  <text x="368" y="28" text-anchor="middle" class="sub" >Задняя сторона · два двигателя</text>
+  <text x="368" y="569.6" text-anchor="middle" class="sub" >Передняя сторона</text>
+  <text x="279.8" y="244.6" text-anchor="middle" class="" >Балка X · 600 мм</text>
+  <polyline points="279.8,258.04 279.8,277.36" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="464.6" y="337" text-anchor="middle" class="" >Лазер ~900 г</text>
+  <polyline points="419.24,337 402.44,331.12" fill="none" stroke="#94969a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="361.28" y="137.92" text-anchor="middle" class="sub" >Рельс X 550 мм · 2 рельса Y по 450 мм</text>
+  <g transform="translate(0 593)">
+  <g transform="translate(175 0)">
+    <path d="M0 0h18" stroke="#7da3d0" stroke-width="6"/>
+  <text x="25" y="0">Рельсы MGN12</text>
+    <path class="field-line" d="M151 0h18"/>
+  <text x="176" y="0">Рабочее поле</text>
+    <rect x="298" y="-4" width="16" height="8" fill="#f0dccb" stroke="#a77c5a"/>
+  <text x="322" y="0">Фанера A4</text>
+  </g>
+  </g>
+</svg>

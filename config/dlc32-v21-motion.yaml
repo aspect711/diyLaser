@@ -1,0 +1,54 @@
+# CoreXY motion bring-up for MKS DLC32 V2.1. Keep the laser head unpowered.
+# GT2 2 mm, 20 teeth, 1.8 degree motors, 1/16 microstepping.
+name: diyLaser CoreXY A4 Motion Test
+board: MKS-DLC32 V2.1
+
+kinematics:
+  corexy:
+
+stepping:
+  engine: I2S_STATIC
+  idle_ms: 254
+  pulse_us: 6
+  dir_delay_us: 10
+  disable_delay_us: 0
+
+i2so:
+  bck_pin: gpio.16
+  ws_pin: gpio.17
+  data_pin: gpio.21
+
+axes:
+  shared_stepper_disable_pin: I2SO.0
+  x:
+    steps_per_mm: 80
+    max_rate_mm_per_min: 3000
+    acceleration_mm_per_sec2: 300
+    max_travel_mm: 450
+    soft_limits: false
+    homing:
+      cycle: 0
+      allow_single_axis: false
+    motor0:
+      limit_neg_pin: gpio.36:low
+      hard_limits: false
+      pulloff_mm: 2
+      stepstick:
+        step_pin: I2SO.1
+        direction_pin: I2SO.2
+  y:
+    steps_per_mm: 80
+    max_rate_mm_per_min: 3000
+    acceleration_mm_per_sec2: 300
+    max_travel_mm: 320
+    soft_limits: false
+    homing:
+      cycle: 0
+      allow_single_axis: false
+    motor0:
+      limit_neg_pin: gpio.35:low
+      hard_limits: false
+      pulloff_mm: 2
+      stepstick:
+        step_pin: I2SO.5
+        direction_pin: I2SO.6
