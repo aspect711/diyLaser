@@ -1,0 +1,33 @@
+# Локальные файлы системы, редакторов и CAD
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.FCStd[0-9]*
+*.bak
+*.autosave
+
+# Настройки на конкретном компьютере и секреты
+.env
+.env.*
+!.env.example
+*.local.*
+*.pem
+*.key
+
+# Локальные сборки и среды
+/build/
+/dist/
+/out/
+node_modules/
+.venv/
+__pycache__/
+.pio/
+.pioenvs/
+.pytest_cache/
+
+# Задания для конкретного принтера или станка
+*.gcode
+*.gcode.3mf
+*.bgcode
+*.gcode.gz
