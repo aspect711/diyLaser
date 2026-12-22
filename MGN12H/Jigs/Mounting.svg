@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="665" viewBox="0 0 1140 665">
+<title>Установка рельса MGN12 на профиль 2040 по упору 4 мм</title>
+<style>text{font:18px Arial,sans-serif;fill:#15354a}.h{font-size:28px;font-weight:bold}.b{font-size:20px;font-weight:bold}.w{fill:white;font-weight:bold;text-anchor:middle}.n{font-size:16px}.d{stroke:#173349;stroke-width:1.5;fill:none}</style>
+<rect width="1140" height="665" fill="#f6f9fb"/>
+<text class="h" x="46" y="46">Установка MGN12   /   вид с торца</text>
+<text x="46" y="78">Поверни профиль монтажной гранью вверх. Скос на шаблоне отмечает сторону отсчёта.</text>
+<path d="M465 112V527" stroke="#d8e2ec" stroke-width="2"/>
+<g transform="translate(76 0)">
+<text class="b" x="0" y="132">Y20   /   верхняя грань 20 мм</text>
+<rect x="50" y="310" width="200" height="187" fill="#d3dfe9" stroke="#738b9f"/>
+<path d="M120 310v26h-25v25h110v-25h-25v-26Z" fill="#839cad"/>
+<rect x="90" y="230" width="120" height="80" fill="#126581"/>
+<text class="w" x="150" y="261">Рельс</text><text class="w" x="150" y="288">12 мм</text>
+<path d="M0 410H50V310H90V215H215V310H254V410H304V160H40L0 200Z" fill="#edab50" stroke="#a86b1b" stroke-width="1.5"/>
+<path d="M50 410V310H90V230" stroke="#a83721" stroke-width="4" fill="none"/>
+<path d="M50 424V464 M90 320V464 M50 450H90 M45 455l10 -10 M85 455l10 -10" class="d"/>
+<text x="104" y="456" class="b">4 мм</text>
+<path d="M60 188H157 M145 179l12 9 -12 9" stroke="#553614" stroke-width="4" fill="none"/>
+<path d="M265 260H226 M237 251l-11 9 11 9" stroke="#553614" stroke-width="4" fill="none"/>
+<text x="0" y="526" class="n">Скос у одной и той же кромки.</text>
+</g><g transform="translate(548 0)">
+<text class="b" x="0" y="132">X40   /   передняя грань 40 мм</text>
+<rect x="50" y="310" width="400" height="187" fill="#d3dfe9" stroke="#738b9f"/>
+<path d="M120 310v26h-25v25h110v-25h-25v-26Z" fill="#839cad"/><path d="M320 310v26h-25v25h110v-25h-25v-26Z" fill="#839cad"/>
+<rect x="90" y="230" width="120" height="80" fill="#126581"/>
+<text class="w" x="150" y="261">Рельс</text><text class="w" x="150" y="288">12 мм</text>
+<path d="M0 410H50V310H90V215H215V310H454V410H504V160H40L0 200Z" fill="#edab50" stroke="#a86b1b" stroke-width="1.5"/>
+<path d="M50 410V310H90V230" stroke="#a83721" stroke-width="4" fill="none"/>
+<path d="M50 424V464 M90 320V464 M50 450H90 M45 455l10 -10 M85 455l10 -10" class="d"/>
+<text x="104" y="456" class="b">4 мм</text>
+<path d="M60 188H157 M145 179l12 9 -12 9" stroke="#553614" stroke-width="4" fill="none"/>
+<path d="M265 260H226 M237 251l-11 9 11 9" stroke="#553614" stroke-width="4" fill="none"/>
+<text x="0" y="526" class="n">Слева на рисунке — верхняя кромка балки X.</text>
+</g>
+<text x="46" y="571" class="b">1. Прижми шаблон к профилю по стрелке вправо.    2. Рельс подожми к ступеньке влево.</text>
+<text x="46" y="606">Ставь шаблоны между винтами. Перед проверкой хода сними их. Каретки оставь на рельсах.</text>
+<text x="46" y="635" class="n">Для второй направляющей Y окончательную параллельность выставляй по первой, уже без шаблонов.</text></svg>

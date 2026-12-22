@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="880" viewBox="0 0 1250 880">
+<title>LT-K40 • MGN12H • план рамы и разрез портала</title>
+<style>
+ text{font:17px Arial,sans-serif;fill:#19344b} .h{font-weight:bold;font-size:30px}.m{font-size:20px;font-weight:bold}.s{font-size:15px;fill:#455d72}.c{text-anchor:middle}.l{fill:#027856;font-weight:bold}.f{fill:#d1dbe4;stroke:#5a7187}.r{fill:#0a7c98;stroke:#02566c}.b{fill:#f1b24a;stroke:#986009}.a{fill:#334e67;stroke:#172b44}.k{fill:#23466d;stroke:#102944}.d{stroke:#65788c;stroke-width:1.2;fill:none}.wh{fill:white;font-weight:bold}.v{fill:#6b5d9e}
+</style>
+<rect width="1250" height="880" fill="#f8fbfd"/>
+<text class="h" x="48" y="54">LaserTree LT-K40   /   CoreXY на MGN12H</text>
+<text class="s" x="48" y="87">Габаритная схема в мм    •    Портал в заднем положении    •    Ремни и двигатели не показаны</text>
+<path d="M795 117V820" stroke="#ccd9e1"/>
+<g transform="translate(90 171)">
+<path class="d" d="M0 -5 V-38 M660 -5 V-38 M0 -28H660 M-5 -23l10 -10 M655 -23l10 -10 M-5 0 H-40 M-5 600 H-40 M-30 0 V600 M-35 5l10 -10 M-35 605l10 -10"/>
+<text class="c m" x="330" y="-38">660</text><text class="c m" transform="translate(-41 300) rotate(-90)">600</text>
+<rect class="f" width="660" height="20"/><rect class="f" y="580" width="660" height="20"/>
+<rect class="f" x="10" y="20" width="20" height="560"/><rect class="f" x="630" y="20" width="20" height="560"/>
+<rect class="r" x="14" y="45" width="12" height="450"/><rect class="r" x="634" y="45" width="12" height="450"/>
+<rect x="90" y="150" width="480" height="380" fill="#dcf3eb" stroke="#028763" stroke-width="2" stroke-dasharray="7 4"/>
+<g fill="white" stroke="#83bba9"><rect x="115" y="191.5" width="210" height="297"/><rect x="335" y="191.5" width="210" height="297"/></g>
+<text class="c h" x="220" y="337">A4</text><text class="c h" x="440" y="337">A4</text>
+<text class="c s" x="220" y="366">210 × 297</text><text class="c s" x="440" y="366">210 × 297</text>
+<text class="c l" x="330" y="516">Расчётное поле 480 × 380</text>
+<text class="c s" x="330" y="562">Между листами 10 мм   ·   По краям 25 мм   ·   Спереди и сзади по 41,5 мм</text>
+<g transform="translate(0 80)">
+<rect class="a" x="0" y="-52" width="54" height="82"/><rect class="a" x="606" y="-52" width="54" height="82"/>
+<rect class="f" x="0" y="-10" width="660" height="20"/>
+<rect class="r" x="55" y="-6" width="550" height="12"/><rect class="r" x="55" y="10" width="550" height="8"/>
+<rect class="b" x="307" y="-13.5" width="46" height="36.5"/>
+<rect class="a" x="296" y="-17" width="68" height="46"/><rect class="v" x="300" y="-34" width="60" height="17"/>
+<rect fill="#8d9bab" x="300" y="29" width="60" height="8"/>
+<rect class="k" x="297" y="37" width="66" height="66"/><text class="c wh" x="330" y="76">K40</text>
+<text class="c m" x="180" y="-23">X  ·  2 × 550</text>
+</g>
+<text class="c m" transform="translate(64 315) rotate(-90)">Y  ·  450</text>
+<text class="c m" transform="translate(610 315) rotate(-90)">Y  ·  450</text>
+<text class="c s" x="330" y="636">ПЕРЕДНЯЯ СТОРОНА</text>
+</g>
+<text class="m" x="825" y="144">Сечение балки X</text>
+<text class="s" x="825" y="173">Вид с торца. Справа передняя сторона.</text>
+<g transform="translate(939 503) scale(2.45 -2.45)" stroke-width=".5">
+<rect class="f" x="-10" y="21" width="20" height="40"/>
+<rect class="r" x="-6" y="61" width="12" height="8"/>
+<rect class="r" x="10" y="25" width="8" height="12"/>
+<path class="b" d="M-13.5 64H-6V69H6V64H13.5V74H-13.5Z"/>
+<path class="b" d="M13 17.5H23V44.5H13V37H18V25H13Z"/>
+<path class="a" d="M-17 74H23V14H29V80H-17Z"/>
+<rect class="v" x="-34" y="68" width="17" height="38"/>
+<rect x="29" y="4" width="8" height="76" fill="#8d9bab"/>
+<rect class="k" x="37" y="-46" width="66" height="134"/>
+<path d="M70 -46V-60" stroke="#137c63" stroke-dasharray="2 1"/>
+<path class="d" style="stroke-width:.45" d="M0 15 V-51 M0 -50H70 M-2 -52l4 4 M68 -52l4 4"/>
+</g>
+<text class="wh c" x="1110" y="448">LT-K40</text><text class="wh c" x="1110" y="472">66 × 134</text>
+<text class="c" transform="translate(944 403) rotate(-90)">20 × 40</text>
+<text class="s c" x="1025" y="647">70 до оси головки</text>
+<rect class="r" x="825" y="684" width="16" height="16"/><text x="855" y="698">Рельсы на двух гранях профиля</text>
+<rect class="b" x="825" y="716" width="16" height="16"/><text x="855" y="730">Каретки MGN12H</text>
+<rect class="a" x="825" y="748" width="16" height="16"/><text x="855" y="762">Угловой кронштейн</text>
+<rect class="v" x="825" y="780" width="16" height="16"/><text x="855" y="794">Место под зажимы двух ремней</text>
+<text class="s" x="48" y="851">Положение оси луча и размеры крепления LT-K40 требуют сверки с модулем. Сечение увеличено. Для изготовления используйте замеры деталей.</text>
+</svg>
