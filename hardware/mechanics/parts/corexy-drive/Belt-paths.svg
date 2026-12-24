@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1562 800" width="1562" height="800" font-family="Arial,sans-serif" fill="#20364b">
+<rect width="1562" height="800" fill="#eef3f7"/>
+<text x="48" y="46" font-size="29" font-weight="bold">CoreXY   /   Трассы ремней GT2 шириной 10 мм</text>
+<text x="1514" y="46" font-size="22" text-anchor="end">Вид сверху   ·   X вправо   ·   Y вниз</text>
+<g transform="translate(48 130)">
+<text fill="#bf3442" font-weight="700" font-size="30" y="-31">A  /  нижний</text>
+<text x="699" y="-31" text-anchor="end" font-size="24">Z = 165 мм</text>
+<rect width="700" height="600" fill="white" stroke="#c4d0dc" stroke-width="3"/>
+<path d="M24 75V525 M676 75V525 M41 300H659" stroke="#c3cfdb" stroke-width="12"/>
+<rect x="312" y="323" width="76" height="26" rx="3" fill="#e5a56e"/>
+<g transform="translate(0 0)">
+<g fill="#23374b">
+<circle cx="42" cy="46" r="6"/><circle cx="645.268" cy="337" r="6"/>
+<circle cx="42" cy="570" r="6"/><circle cx="645.268" cy="570" r="6"/>
+</g>
+<circle cx="54.732" cy="337" r="6" stroke="#22364a" fill="white" stroke-width="2"/>
+<path d="M334 343.366 H54.732 a6.366 6.366 0 0 1 -6.366 -6.366 V46 a6.366 6.366 0 0 0 -12.732 0 V570 a6.366 6.366 0 0 0 6.366 6.366 H645.268 a6.366 6.366 0 0 0 6.366 -6.366 V337 a6.366 6.366 0 0 0 -6.366 -6.366 H366" stroke="#bf3442" fill="none" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g font-size="21" text-anchor="middle">
+<text x="350" y="36">Задняя поперечина</text><text x="350" y="595">Передняя поперечина</text>
+<text x="145" y="53" fill="#bf3442" font-weight="700">Мотор A · 20T</text>
+<text x="350" y="276">Балка X</text>
+<text x="350" y="390">Зажимы на каретке</text>
+<text x="117" y="323">Гладкий</text><text x="575" y="323">Зубчатый</text>
+<text x="350" y="489" font-size="30" fill="#bf3442" font-weight="700">2269,8 мм</text>
+<text x="350" y="521">Оси передних роликов Y = 570 мм</text></g></g>
+<g transform="translate(814 130)">
+<text fill="#00745e" font-weight="700" font-size="30" y="-31">B  /  верхний</text>
+<text x="699" y="-31" text-anchor="end" font-size="24">Z = 183 мм</text>
+<rect width="700" height="600" fill="white" stroke="#c4d0dc" stroke-width="3"/>
+<path d="M24 75V525 M676 75V525 M41 300H659" stroke="#c3cfdb" stroke-width="12"/>
+<rect x="312" y="323" width="76" height="26" rx="3" fill="#e5a56e"/>
+<g transform="translate(700 0) scale(-1 1)">
+<g fill="#23374b">
+<circle cx="42" cy="46" r="6"/><circle cx="645.268" cy="337" r="6"/>
+<circle cx="42" cy="558" r="6"/><circle cx="645.268" cy="558" r="6"/>
+</g>
+<circle cx="54.732" cy="337" r="6" stroke="#22364a" fill="white" stroke-width="2"/>
+<path d="M334 343.366 H54.732 a6.366 6.366 0 0 1 -6.366 -6.366 V46 a6.366 6.366 0 0 0 -12.732 0 V558 a6.366 6.366 0 0 0 6.366 6.366 H645.268 a6.366 6.366 0 0 0 6.366 -6.366 V337 a6.366 6.366 0 0 0 -6.366 -6.366 H366" stroke="#00745e" fill="none" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g font-size="21" text-anchor="middle">
+<text x="350" y="36">Задняя поперечина</text><text x="350" y="595">Передняя поперечина</text>
+<text x="555" y="53" fill="#00745e" font-weight="700">Мотор B · 20T</text>
+<text x="350" y="276">Балка X</text>
+<text x="350" y="390">Зажимы на каретке</text>
+<text x="583" y="323">Гладкий</text><text x="125" y="323">Зубчатый</text>
+<text x="350" y="489" font-size="30" fill="#00745e" font-weight="700">2245,8 мм</text>
+<text x="350" y="521">Оси передних роликов Y = 558 мм</text></g></g>
+<text x="48" y="775" font-size="22">Показаны делительные линии. Длины расчётные, без припуска на захват при натяжении. Не использовать как шаблон для сверления.</text></svg>

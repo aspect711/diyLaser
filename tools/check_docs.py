@@ -38,7 +38,7 @@ def main():
                 if url.scheme or url.netloc or not url.path:
                     continue
                 checked += 1
-                target = Path(normpath(path.parent / unquote(url.path)))
+                target = Path(normpath((path.parent / unquote(url.path)).as_posix()))
                 if target not in targets:
                     print(f"{path}:{number} — путь не найден: {target}", file=sys.stderr)
                     errors += 1
