@@ -9,8 +9,8 @@
 | Задача | Раздел |
 |---|---|
 | Сверить комплектующие или поправить количество | [Ведомость](../hardware/bom.csv) |
-| Открыть основную сборку и проверить расположение уголков | [CoreXY Laser](../hardware/mechanics/assemblies/laser/README.md) |
-| Сравнить с прежней компоновкой OneX | [Инструкция OneX](../hardware/mechanics/assemblies/one-x/README.md) |
+| Открыть основную сборку и проверить расположение уголков | [OneX Top Y 640](../hardware/mechanics/assemblies/top-y-640/README.md) |
+| Сравнить с прежней компоновкой OneX | [Архив моделей](../archive/README.md#предыдущие-компоновки) |
 | Найти файл для печати | [Детали и оснастка](../hardware/mechanics/README.md) |
 | Связать разъём платы с назначением сигнала | [Электроника](../hardware/electronics/README.md) |
 | Сохранить проверенный конфиг контроллера | [Прошивка](../firmware/README.md) |

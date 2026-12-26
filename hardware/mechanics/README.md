@@ -4,13 +4,8 @@
 
 | Узел | Назначение | Файлы |
 |---|---|---|
-| [CoreXY Laser](assemblies/laser/README.md) | Основная сборка, этап 05. Рама 700 × 600 × 320, портал OneX и привод CoreXY | [STEP](assemblies/laser/CoreXY-Laser.step) · [SolidCraft](assemblies/laser/CoreXY-Laser.sc) |
-| [OneX Top Y](assemblies/top-y/README.md) | Верхние рельсы Y на той же раме, балка X на Z = 110…150 | [SolidCraft](assemblies/top-y/CoreXY-TopY.sc) · [STEP](assemblies/top-y/CoreXY-TopY.step) · [3MF](parts/top-y/TopY-Kit.3mf) |
-| [OneX](assemblies/one-x/README.md) | Габаритная модель с одним рельсом X в верхнем пазу передней грани | [STEP](assemblies/one-x/CoreXY-OneX.step) · [SolidCraft](assemblies/one-x/CoreXY-OneX.sc) |
-| [Dual X](assemblies/dual-x/README.md) | Вариант с двумя рельсами X на разных гранях | [STEP](assemblies/dual-x/CoreXY-MGN12H.step) · [SolidCraft](assemblies/dual-x/CoreXY-MGN12H.sc) |
-| [Привод CoreXY](parts/corexy-drive/README.md) | Моторы, ролики, оси, ремни и зажимы | [Схема](parts/corexy-drive/Belt-paths.svg) · [7 печатных деталей](parts/corexy-drive/Compact-Print.3mf) · [Передние пластины](parts/corexy-drive/Corner-Idlers.step) |
-| [Крепление балки X](parts/bridge-mount/README.md) | Левый и правый башмаки с опорами осей | [STEP](parts/bridge-mount/Bridge-Mount.step) · [3MF](parts/bridge-mount/Bridge-Mount.3mf) |
+| [OneX Top Y 640](assemblies/top-y-640/README.md) | Основная сборка, этап 06, ред. 14. Каретка 48 мм с рёбрами и ручными салазками LT-K40 на М4×14, два цельных зажима ремней на М3×30, проверенные положения на 480 × 330 мм. Балка 640 на высоте кареток Y, опоры с крышками под М3×20 и одну шайбу, пакет роликов 28,60 мм, расчётный шаг ремней 13,925 мм | [SolidCraft](assemblies/top-y-640/CoreXY-TopY-640-M3.sc) · [STEP](assemblies/top-y-640/CoreXY-TopY-640.step) · [Каретка](parts/top-y-640/X-Carriage.3mf) · [Зажим М3](parts/top-y-640/Clamp-M3.stl) · [Гайки и рёбра](parts/top-y-640/README.md#каретка-x-и-зажимы) · [Ремни](assemblies/top-y-640/Belt-paths.svg) · [Печать](parts/top-y-640/README.md) · [Опоры с крышками](parts/top-y-640/Bridges.3mf) · [Крышки балки](parts/top-y-640/BridgeCaps.3mf) · [Передние крышки](parts/top-y-640/FrontCaps.3mf) · [Моторные пластины](parts/top-y-640/MotorPlates.3mf) |
 | [Уголок под М5×12](parts/corner-m5/README.md) | Примерка на профиле 2040 | [STL](parts/corner-m5/Corner-2040-M5x12.stl) · [3MF](parts/corner-m5/Corner-2040-M5x12.3mf) |
 | [Кондукторы](jigs/rail-alignment/README.md) | Установка рельсов на грани 20 и 40 мм | [Y20](jigs/rail-alignment/MGN12-Y20.stl) · [X40](jigs/rail-alignment/MGN12-X40.stl) |
 
-OneX и Dual X показывают прежнюю раму 660 × 600. Для сборки на стойках смотри CoreXY Laser. Файлы для пробной печати лежат в каталогах деталей и оснастки. При редактировании сохраняй исходник, экспорт и инструкцию рядом. Архивный [вариант на валах](../../archive/shafts/README.md) использует другие размеры и крепления.
+Профили и крепления собраны в [каталоге деталей](parts/README.md). [Предыдущие сборки и их файлы печати](../../archive/README.md) хранятся по версиям.

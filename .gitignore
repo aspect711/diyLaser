@@ -6,6 +6,7 @@ Thumbs.db
 *.FCStd[0-9]*
 *.bak
 *.autosave
+.~*.sc.lock
 
 # Настройки на конкретном компьютере и секреты
 .env
@@ -31,3 +32,6 @@ __pycache__/
 *.gcode.3mf
 *.bgcode
 *.gcode.gz
+
+# Локальные копии flash с настройками платы и инструменты
+/firmware/.local/

@@ -1,0 +1,35 @@
+# Стенд без лазера. Валы свободны, оси независимы.
+board: MKS DLC32 V2.2
+name: DLC32 XY bench
+kinematics:
+  Cartesian:
+
+i2so:
+  bck_pin: gpio.16
+  ws_pin: gpio.17
+  data_pin: gpio.21
+
+stepping:
+  engine: I2S_STATIC
+  idle_ms: 250
+  pulse_us: 6
+  dir_delay_us: 10
+
+axes:
+  shared_stepper_disable_pin: i2so.0
+  x:
+    steps_per_mm: 100
+    max_rate_mm_per_min: 600
+    acceleration_mm_per_sec2: 50
+    motor0:
+      standard_stepper:
+        step_pin: i2so.1
+        direction_pin: i2so.2
+  y:
+    steps_per_mm: 100
+    max_rate_mm_per_min: 600
+    acceleration_mm_per_sec2: 50
+    motor0:
+      standard_stepper:
+        step_pin: i2so.5
+        direction_pin: i2so.6

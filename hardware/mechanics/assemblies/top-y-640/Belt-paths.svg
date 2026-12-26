@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1550 820" width="1550" height="820" font-family="Arial,sans-serif" fill="#20364b">
+<title>OneX Top Y 640. Делительные линии ремней A и B при X = 350 и Y = 300</title>
+<rect width="1550" height="820" fill="#eef3f7"/>
+<text x="50" y="52" font-size="32" font-weight="bold">Top Y 640  /  Трассы GT2 шириной 10 мм</text>
+<text x="1500" y="52" font-size="23" text-anchor="end">Вид сверху  ·  X вправо  ·  Y вниз</text>
+<g transform="translate(50 135)">
+<text fill="#b82b3d" font-size="28" font-weight="bold" y="-25">A  /  нижний</text>
+<text x="700" text-anchor="end" font-size="24" y="-25">Z = 184,0375 мм</text>
+<rect width="700" height="600" fill="white" stroke="#bfceda" stroke-width="2"/>
+<path d="M10 75V525 M690 75V525 M75 314H625" stroke="#98adbe" stroke-width="12"/>
+<path d="M30 300H670" stroke="#c7d4de" stroke-width="20" opacity=".8"/>
+<rect x="326" y="283.7" width="48" height="49.8" rx="3" fill="#f5ad62"/>
+<g transform="translate(0 0)">
+<rect x="21" y="25" width="42" height="42" rx="4" fill="#cad6df"/>
+<circle cx="42" cy="46" r="6"/><circle cx="645.268" cy="300" r="6"/>
+<circle cx="42" cy="570" r="6"/><circle cx="645.268" cy="570" r="6"/>
+<circle cx="54.732" cy="300" r="6" fill="white" stroke="#20364b" stroke-width="2"/>
+<path d="M348 306.366 H54.732 a6.366 6.366 0 0 1 -6.366 -6.366 V46 a6.366 6.366 0 0 0 -12.732 0 V570 a6.366 6.366 0 0 0 6.366 6.366 H645.268 a6.366 6.366 0 0 0 6.366 -6.366 V300 a6.366 6.366 0 0 0 -6.366 -6.366 H352" stroke="#b82b3d" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g text-anchor="middle" font-size="20">
+<text x="154" y="53" font-weight="bold" fill="#b82b3d">Мотор A · 20T</text>
+<text x="350" y="53">Задняя сторона</text>
+<text x="350" y="270">Балка X  ·  640 мм</text>
+<text x="130" y="356">Гладкий</text>
+<text x="570" y="356">Зубчатый</text>
+<text x="350" y="385">Пазы LA и RA</text>
+<text x="350" y="469" fill="#b82b3d" font-size="31" font-weight="bold">2297,8 мм</text>
+<text x="350" y="506">Передние ролики на Y = 570 мм</text>
+</g></g>
+<g transform="translate(800 135)">
+<text fill="#00745e" font-size="28" font-weight="bold" y="-25">B  /  верхний</text>
+<text x="700" text-anchor="end" font-size="24" y="-25">Z = 197,9625 мм</text>
+<rect width="700" height="600" fill="white" stroke="#bfceda" stroke-width="2"/>
+<path d="M10 75V525 M690 75V525 M75 314H625" stroke="#98adbe" stroke-width="12"/>
+<path d="M30 300H670" stroke="#c7d4de" stroke-width="20" opacity=".8"/>
+<rect x="326" y="283.7" width="48" height="49.8" rx="3" fill="#f5ad62"/>
+<g transform="translate(700 0) scale(-1 1)">
+<rect x="21" y="25" width="42" height="42" rx="4" fill="#cad6df"/>
+<circle cx="42" cy="46" r="6"/><circle cx="645.268" cy="300" r="6"/>
+<circle cx="42" cy="558" r="6"/><circle cx="645.268" cy="558" r="6"/>
+<circle cx="54.732" cy="300" r="6" fill="white" stroke="#20364b" stroke-width="2"/>
+<path d="M348 306.366 H54.732 a6.366 6.366 0 0 1 -6.366 -6.366 V46 a6.366 6.366 0 0 0 -12.732 0 V558 a6.366 6.366 0 0 0 6.366 6.366 H645.268 a6.366 6.366 0 0 0 6.366 -6.366 V300 a6.366 6.366 0 0 0 -6.366 -6.366 H352" stroke="#00745e" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g text-anchor="middle" font-size="20">
+<text x="546" y="53" font-weight="bold" fill="#00745e">Мотор B · 20T</text>
+<text x="350" y="53">Задняя сторона</text>
+<text x="350" y="270">Балка X  ·  640 мм</text>
+<text x="570" y="356">Гладкий</text>
+<text x="130" y="356">Зубчатый</text>
+<text x="350" y="385">Пазы LB и RB</text>
+<text x="350" y="469" fill="#00745e" font-size="31" font-weight="bold">2273,8 мм</text>
+<text x="350" y="506">Передние ролики на Y = 558 мм</text>
+</g></g>
+<text x="50" y="785" font-size="22">Длины по корду при нулевых поправках натяжки, без запаса. Перед резом проверить обе трассы шнуром.</text></svg>

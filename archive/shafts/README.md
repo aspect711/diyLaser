@@ -1,6 +1,6 @@
 # Архив · CoreXY на круглых валах
 
-[Текущая компоновка на MGN12H](../../hardware/mechanics/assemblies/one-x/README.md) · [Вариант с двумя рельсами X](../../hardware/mechanics/assemblies/dual-x/README.md)
+[Текущая компоновка на MGN12H](../../hardware/mechanics/assemblies/top-y-640/README.md) · [Ранние OneX и Dual X](../MGN12H-660.zip)
 
 Расчёты ниже и файлы CoreXY-720 относятся к предыдущей конструкции. Для версии MGN12H покупать валы и втулки LM не требуется.
 
