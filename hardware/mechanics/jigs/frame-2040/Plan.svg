@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Arial,sans-serif" font-size="16" fill="#18364a">
+<rect width="760" height="440" rx="12" fill="#f5f8fa"/>
+<text x="28" y="34" font-weight="bold">Вид сверху · вставка установлена</text>
+<g transform="translate(72 88) scale(2.2)">
+<path fill="#137970" d="M-5 -5H125V25.2H25.2V125H-5Z"/>
+<path fill="#c7d6df" stroke="#718798" stroke-width=".5" d="M20 0H146V20H20Z M0 20H20V146H0Z"/>
+<path stroke="#879cab" stroke-width="5" d="M20 10H146M10 20V146"/>
+<path fill="#f6b479" d="M-15 -15H20V20H-15Z"/>
+<path fill="#dc783b" stroke="#8d491a" stroke-width=".6" stroke-dasharray="2 1" d="M0 0H20V20H0Z"/>
+</g>
+<text x="165" y="195">Угол без вставки</text>
+<path fill="#137970" d="M166 215H284V245H196V333H166Z"/>
+<circle cx="196" cy="245" r="9" fill="#f5f8fa"/>
+<path stroke="#18364a" fill="none" d="M192 241L231 280H250"/>
+<text x="256" y="285">Ø3 мм</text>
+<text x="440" y="34" font-weight="bold">Разрез поперёк паза</text>
+<g transform="translate(483 59) scale(5)">
+<path fill="#137970" d="M0 20H5V40H25.2V20H30.2V45H0Z"/>
+<path fill="#c7d6df" stroke="#718798" stroke-width=".25" d="M5 0H25V40H5Z"/>
+</g>
+<text x="559" y="140" text-anchor="middle">2040</text>
+<path stroke="#18364a" fill="none" d="M508 288V314M609 288V314M508 304H609M640 159H660M640 259H660M650 159V259"/>
+<text x="559" y="333" text-anchor="middle">20,2 мм</text><text x="663" y="215">20 мм</text>
+<path fill="#137970" d="M166 366h16v16h-16Z"/><text x="192" y="380">Г-образный кондуктор</text>
+<path fill="#dc783b" d="M166 396h16v16h-16Z"/><text x="192" y="410">Съёмный упор 20 × 20 мм</text>
+<path fill="#c7d6df" d="M460 366h16v16h-16Z"/><text x="486" y="380">Профиль на ребре</text>
+<text x="460" y="410">Дно и стенки по 5 мм</text></svg>
