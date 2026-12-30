@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Жёсткость опор балки X · OneX Top Y 640</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#182930,#edf3f2);--pale:light-dark(#586b70,#b6c6cb);--rule:light-dark(#d5dfdf,#43585c);--paper:light-dark(#fff,#132329);--viz-series-1:light-dark(#08785f,#5bdbb4)}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);max-width:810px;margin:0 auto;padding:clamp(12px,4vw,42px);font:16px/1.48 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+header{border-bottom:1px solid var(--rule);padding-bottom:14px;color:var(--pale);font-size:14px}
+h1{font-size:clamp(24px,4vw,34px);font-weight:650;letter-spacing:-.025em;color:var(--ink);margin:4px 0 2px}
+h3{font-size:19px;margin:24px 0 4px}
+.text-muted,footer{color:var(--pale)}
+.text-small,footer{font-size:14px}.tabular-nums{font-variant-numeric:tabular-nums}
+.viz-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,254px),1fr));gap:16px 30px;margin:20px 0}
+label{display:block;font-size:14px}output{float:right;font-weight:650}
+select,input{display:block;width:100%;accent-color:var(--viz-series-1);margin:7px 0 0}
+input{height:26px}select{font:inherit;padding:8px;border-radius:6px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:11px 7px;text-align:left;border-bottom:1px solid var(--rule)}
+thead th{font-size:14px;color:var(--pale);font-weight:500}
+.text-end{text-align:right}
+.viz-row{display:flex;justify-content:space-between;gap:5px 16px;flex-wrap:wrap}
+#bf-delta{color:var(--viz-series-1);font-weight:650}
+footer{margin:24px 0 5px;border-top:1px solid var(--rule);padding-top:13px}
+a{color:var(--viz-series-1)}
+@media(max-width:480px){body{font-size:14px}td,th{padding:9px 3px}thead th{font-size:12px}}
+</style>
+</head>
+<body>
+<header>OneX Top Y 640 · редакция 20<h1>Исходная опора, B1 и B2</h1>Расчёт малых перемещений для левого узла относительно блока Y.</header>
+<section id="bridge-fem-one" lang="ru">
+<h3>Качание одного конца балки</h3>
+<div class="text-small text-muted" style="margin:4px 0 14px">Сила вдоль Y · Жёсткое плечо вниз от центра 2040</div>
+<div class="viz-controls">
+  <label class="form-label">Сила на опору <output class="tabular-nums" id="bf-fv" for="bf-force">10 Н</output>
+  <input class="form-range" id="bf-force" type="range" min="1" max="20" value="10" step="1"></label>
+  <label class="form-label">Плечо <output class="tabular-nums" id="bf-lv" for="bf-arm">100 мм</output>
+  <input class="form-range" id="bf-arm" type="range" min="0" max="150" value="100" step="5"></label>
+</div>
+<div class="viz-controls">
+  <label class="form-label">Контакт опоры с профилем
+    <select class="form-select" id="bf-mode">
+      <option value="loc">У креплений</option>
+      <option value="full">По всей опорной поверхности</option>
+    </select>
+  </label>
+  <label class="form-label">Ось М5×55 в Т-гайке B2
+    <select class="form-select" id="bf-nut">
+      <option value="fixed">Поворот закреплён</option>
+      <option value="hinge">Поворот свободен</option>
+    </select>
+  </label>
+</div>
+<table class="table table-sm tabular-nums" style="margin:14px 0">
+<thead><tr><th scope="col">Узел</th><th class="text-end" scope="col">Поворот</th><th class="text-end" scope="col">Сдвиг точки<br>нагрузки</th></tr></thead>
+<tbody>
+<tr><th scope="row">Исходный</th><td class="text-end" id="bf-a0"></td><td class="text-end" id="bf-y0"></td></tr>
+<tr><th scope="row">B1</th><td class="text-end" id="bf-a1"></td><td class="text-end" id="bf-y1"></td></tr>
+<tr style="font-weight:600;background:color-mix(in srgb,var(--viz-series-1) 10%,transparent)"><th scope="row">B2</th><td class="text-end" id="bf-a2"></td><td class="text-end" id="bf-y2"></td></tr>
+</tbody>
+</table>
+<div class="viz-row tabular-nums" aria-live="polite"><b>Жёсткость B2 по направлению силы</b><span id="bf-delta"></span></div>
+</section>
+<script>
+(()=>{
+  const root=document.getElementById('bridge-fem-one')
+  const get=id=>root.querySelector('#bf-'+id)
+  const data={"loc": {"fixed": [[0.00259698513721702, 8.523020250748801e-05, 3.864951517030286e-06], [0.001047854245875267, 2.7190295414060346e-05, 1.2541495801396358e-06], [0.0009781826614385486, 2.3730265162572748e-05, 1.0364449653698448e-06]], "hinge": [[0.00259698513721702, 8.523020250748801e-05, 3.864951517030286e-06], [0.001047854245875267, 2.7190295414060346e-05, 1.2541495801396358e-06], [0.0009868332703306018, 2.4375252146279855e-05, 1.0848169263129871e-06]]}, "full": {"fixed": [[0.0007991976221805277, 1.9164624128773174e-05, 8.583068749198154e-07], [0.00045367702588294844, 9.985785688848785e-06, 4.4023947480259143e-07], [0.00044642968698964153, 9.564089750676848e-06, 4.1443571113660487e-07]], "hinge": [[0.0007991976221805277, 1.9164624128773174e-05, 8.583068749198154e-07], [0.00045367702588294844, 9.985785688848785e-06, 4.4023947480259143e-07], [0.0004464363469686599, 9.563747805188473e-06, 4.1465513924145e-07]]}}
+  const f=get('force'),h=get('arm'),m=get('mode'),n=get('nut')
+  const fmt=(v,d)=>v.toFixed(d).replace('.',',')
+  function update(){
+    const F=+f.value,H=+h.value
+    get('fv').textContent=F+' Н'
+    get('lv').textContent=H+' мм'
+    const deflections=data[m.value][n.value].map(([c00,c01,c11],j)=>{
+      const angle=F*(c01+c11*H)
+      const y=F*(c00+2*c01*H+c11*H*H)
+      get('a'+j).textContent=fmt(angle*180/Math.PI,4)+'°'
+      get('y'+j).textContent=fmt(y,y<0.01?4:3)+' мм'
+      return y
+    })
+    const delta=100*(deflections[1]/deflections[2]-1)
+    get('delta').textContent=fmt(deflections[0]/deflections[2],2)+'× к исходному · '+(delta>=0?'+':'')+fmt(delta,1)+'% к B1'
+  }
+  function restore(state){
+    const v=state?.modelContent||{}
+    f.value=Number.isFinite(v.forceN)?v.forceN:10
+    h.value=Number.isFinite(v.armMm)?v.armMm:100
+    m.value=v.contact==='full'?'full':'loc'
+    n.value=v.nut==='hinge'?'hinge':'fixed'
+    update()
+  }
+  for(const control of [f,h,m,n]){
+    control.addEventListener('input',update)
+    control.addEventListener('change',()=>{
+      update()
+      window.openai?.setWidgetState?.({modelContent:{forceN:+f.value,armMm:+h.value,contact:m.value,nut:n.value},privateContent:null})?.catch(()=>{})
+    })
+  }
+  window.addEventListener('openai:set_globals',ev=>{if(ev.detail?.globals?.widgetState)restore(ev.detail.globals.widgetState)})
+  restore(window.openai?.widgetState)
+})()
+</script>
+<footer>Расчётная сила действует на один конец балки в точке измерения. При нулевом плече сила проходит через центр сечения. Изменение плеча влияет и на момент вокруг оси X, и на расстояние до точки измерения. Коэффициенты получены для сплошного материала с модулем 2 ГПа.<p>Границы регулировки выбраны для сравнения вариантов. Допустимую нагрузку и затяжку они не задают. Упругость самой балки, зазоры, люфт и печатные слои не моделировались.</p>
+<a href="measurements.md#сравнение-жёсткости-b1-и-b2-с-исходной-опорой">Методика и расчёт на кручение</a> · <a href="../hardware/mechanics/parts/top-y-640/Section.png">Разрез B2</a></footer>
+</body>
+</html>
