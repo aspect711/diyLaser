@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Arial,sans-serif" fill="#192f42">
+<title>Путь воздуха в закрытом корпусе и сечение каналов LT-K40</title>
+<defs>
+ <marker id="fresh" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#008d96" d="M0 0L6 3 0 6Z"/></marker>
+ <marker id="out" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#bd5a22" d="M0 0L6 3 0 6Z"/></marker>
+ <g id="duct">
+ <path d="M-116 0V192A36 36 0 0 0-80 228H-68V224H-80A32 32 0 0 1-112 192V0ZM-68 0H-72V116H-68V76H-56V72H-68Z" fill="#136772"/>
+ <path d="M-92 -38V135Q-92 170 -70 170" fill="none" stroke="#008d96" stroke-width="5" marker-end="url(#fresh)"/>
+ <rect x="-68" y="122" width="10" height="96" rx="3" fill="#344b60"/>
+ </g>
+</defs>
+<rect width="1200" height="560" fill="#f5f8fa"/>
+<path d="M715 35V520" stroke="#c7d3dc"/>
+<g font-size="26" font-weight="bold"><text x="38" y="48">Закрытый корпус · вид сбоку</text><text x="750" y="48">LT-K40 · вид спереди</text></g>
+<g font-size="19"><text x="38" y="99" fill="#00767b">Приток сверху сзади</text><text x="635" y="466" fill="#a74712" text-anchor="end">Вытяжка снизу спереди</text></g>
+<path d="M86 210V420H613V404M613 353V125H86V151" fill="none" stroke="#344b60" stroke-width="9"/>
+<path d="M26 181H177Q315 181 316 239" fill="none" stroke="#008d96" stroke-width="5" marker-end="url(#fresh)"/><path d="M168 152Q459 143 508 255" fill="none" stroke="#008d96" stroke-width="6" marker-end="url(#fresh)"/>
+<path d="M132 343H548" stroke="#344b60" stroke-width="10"/>
+<rect x="327" y="215" width="68" height="108" rx="4" fill="#8c9eab"/>
+<rect x="286" y="202" width="57" height="81" rx="5" fill="#008d96" fill-opacity=".16" stroke="#00767b" stroke-width="3"/>
+<path d="M351 323H371L365 335H357Z" fill="#344b60"/>
+<g stroke="#bd5a22" fill="none" stroke-width="6" marker-end="url(#out)">
+<path d="M380 332Q509 284 574 334Q595 361 656 376"/><path d="M362 354Q389 403 552 384"/></g>
+<g font-size="17"><text x="101" y="399">Задняя стенка</text><text x="434" y="277">Передняя стенка</text></g>
+<g transform="translate(947 118)">
+<rect x="-68" y="72" width="136" height="297" rx="3" fill="#d4dde5" stroke="#344b60" stroke-width="2"/>
+<rect x="-29" y="244" width="58" height="20" rx="3" fill="#587285"/>
+<path d="M-14 369H14L8 385H-8Z" fill="#344b60"/>
+<use href="#duct"/><use href="#duct" transform="scale(-1 1)"/>
+<text y="174" text-anchor="middle" font-size="22" font-weight="bold">LT-K40</text>
+<path d="M126 0H160M126 228H160M150 0V228M-116 242V272M116 242V272M-116 262H116" fill="none" stroke="#52667b" stroke-width="1.5"/>
+<g font-size="18" text-anchor="middle"><text transform="translate(175 114) rotate(-90)">114 мм</text><text y="286">116 мм</text><text y="46">+36 мм</text></g>
+</g>
+<text x="38" y="525" font-size="17" fill="#52667b">Стрелки показывают предполагаемый поток. Схема без масштаба.</text>
+</svg>

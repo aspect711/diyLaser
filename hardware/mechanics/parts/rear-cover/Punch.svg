@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210"><title>OneX 640 · R10 · Разметка пар горизонтальных лент</title><g font-family="Arial, sans-serif" fill="#18262e">
+<text x="16" y="16" font-size="6" font-weight="700" text-anchor="start">OneX 640   /   R10     Разметка ленты на поперечинах</text>
+<text x="281" y="16" font-size="4" font-weight="700" text-anchor="end">A4     •     1:1     •     мм</text>
+<text x="16" y="24" font-size="3.8" font-weight="400" text-anchor="start">Печать 100 % без подгонки. Проверь шкалу. Вырежи три бумажные части и состыкуй в порядке 1 → 2 → 3.</text>
+<text x="31" y="33" font-size="4" font-weight="700" text-anchor="start">1    /    0–232 мм</text>
+<text x="263" y="33" font-size="3.5" font-weight="400" text-anchor="end">Длина шаблона 232 мм</text>
+<rect x="31" y="37" width="232" height="18" fill="none" stroke="#18262e" stroke-width=".24"/>
+<path d="M31 46 L263 46" stroke="#116960" stroke-width=".22" stroke-dasharray="2 1"/>
+<text x="147.0" y="43" font-size="3.3" font-weight="700" text-anchor="middle">1     →     9 + 9 мм</text>
+<text x="147.0" y="52" font-size="3.3" font-weight="400" text-anchor="middle">Ø12 по стыку полос</text>
+<circle cx="66" cy="46" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M66 38.5 L66 53.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M64 46 L68 46" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="66" y="60.2" font-size="3.5" font-weight="700" text-anchor="middle">35</text>
+<circle cx="226" cy="46" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M226 38.5 L226 53.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M224 46 L228 46" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="226" y="60.2" font-size="3.5" font-weight="700" text-anchor="middle">195</text>
+<text x="31" y="72" font-size="4" font-weight="700" text-anchor="start">2    /    232–466 мм</text>
+<text x="265" y="72" font-size="3.5" font-weight="400" text-anchor="end">Длина шаблона 234 мм</text>
+<rect x="31" y="76" width="234" height="18" fill="none" stroke="#18262e" stroke-width=".24"/>
+<path d="M31 85 L265 85" stroke="#116960" stroke-width=".22" stroke-dasharray="2 1"/>
+<text x="148.0" y="82" font-size="3.3" font-weight="700" text-anchor="middle">2     →     9 + 9 мм</text>
+<text x="148.0" y="91" font-size="3.3" font-weight="400" text-anchor="middle">Ø12 по стыку полос</text>
+<circle cx="68" cy="85" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M68 77.5 L68 92.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M66 85 L70 85" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="68" y="99.2" font-size="3.5" font-weight="700" text-anchor="middle">269</text>
+<circle cx="228" cy="85" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M228 77.5 L228 92.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M226 85 L230 85" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="228" y="99.2" font-size="3.5" font-weight="700" text-anchor="middle">429</text>
+<text x="31" y="111" font-size="4" font-weight="700" text-anchor="start">3    /    466–698 мм</text>
+<text x="263" y="111" font-size="3.5" font-weight="400" text-anchor="end">Длина шаблона 232 мм</text>
+<rect x="31" y="115" width="232" height="18" fill="none" stroke="#18262e" stroke-width=".24"/>
+<path d="M31 124 L263 124" stroke="#116960" stroke-width=".22" stroke-dasharray="2 1"/>
+<text x="147.0" y="121" font-size="3.3" font-weight="700" text-anchor="middle">3     →     9 + 9 мм</text>
+<text x="147.0" y="130" font-size="3.3" font-weight="400" text-anchor="middle">Ø12 по стыку полос</text>
+<circle cx="68" cy="124" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M68 116.5 L68 131.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M66 124 L70 124" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="68" y="138.2" font-size="3.5" font-weight="700" text-anchor="middle">503</text>
+<circle cx="228" cy="124" r="6" fill="none" stroke="#18262e" stroke-width=".25"/>
+<path d="M228 116.5 L228 131.5" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M226 124 L230 124" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="228" y="138.2" font-size="3.5" font-weight="700" text-anchor="middle">663</text>
+<text x="16" y="152" font-size="4.6" font-weight="700" text-anchor="start">Одна пара 698 × 18 мм     /     Повтори 4 раза</text>
+<text x="16" y="161" font-size="3.8" font-weight="400" text-anchor="start">Сложи две целые полосы 9 × 698 мм рядом, сохрани защитную бумагу. Пунктир совмести со стыком.</text>
+<text x="16" y="168" font-size="3.8" font-weight="400" text-anchor="start">Отметь шесть центров от левого конца ленты. Вырежи круги Ø12 на подложке. Ленту на три части не дели.</text>
+<text x="16" y="175" font-size="3.8" font-weight="400" text-anchor="start">На раме начни в 1 мм от левого края. Оси пар по высоте от низа рамы — 10, 120, 140 и 310 мм.</text>
+<path d="M16 189 L116 189" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M16 189 L16 184" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M26 189 L26 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M36 189 L36 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M46 189 L46 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M56 189 L56 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M66 189 L66 184" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M76 189 L76 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M86 189 L86 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M96 189 L96 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M106 189 L106 186" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<path d="M116 189 L116 184" stroke="#18262e" stroke-width=".22" stroke-dasharray="none"/>
+<text x="16" y="195" font-size="3.4" font-weight="400" text-anchor="start">0</text>
+<text x="66" y="195" font-size="3.4" font-weight="400" text-anchor="middle">50</text>
+<text x="116" y="195" font-size="3.4" font-weight="400" text-anchor="middle">100 мм</text>
+<text x="281" y="191" font-size="4" font-weight="700" text-anchor="end">Задняя крышка    /    Вид снаружи</text>
+</g></svg>
